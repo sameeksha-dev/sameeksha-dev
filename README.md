@@ -2,14 +2,14 @@
 
 <h2 align="center">Aspiring Software Developer | Learning & Building 🚀</h2><p align="center">
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
+<p align="center">
+  <a href="https://www.linkedin.com/in/sameeksha-mishra-316870270/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:sameekshamishra381@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-orange?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
-
 ⚡ About Me
 
 Hello! I'm Sameeksha, a student passionate about technology, coding and software development.
