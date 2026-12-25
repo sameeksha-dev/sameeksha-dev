@@ -1,16 +1,50 @@
-## Hi there 👋
+👩‍💻 Sameeksha Mishra
 
-<!--
-**sameeksha-dev/sameeksha-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">Aspiring Software Developer | Learning & Building 🚀</h2><p align="center">
+  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> •
+  <a href="YOUR_PORTFOLIO_URL">Portfolio</a> •
+  <a href="mailto:YOUR_EMAIL">Email</a>
+</p>---
 
-Here are some ideas to get you started:
+⚡ About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Hello! I'm Sameeksha, a student passionate about technology, coding and software development.
+
+- 🌱 Currently learning Data Structures & Algorithms.
+- 💻 Exploring Java, C, JavaScript and Web Development.
+- 🧠 Interested in problem-solving and learning new technologies.
+- 🚀 Building projects to improve my development skills.
+- 🎯 Goal: To become a skilled Software Engineer.
+
+---
+
+🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,git,github,vscode" />
+</p>---
+
+🚀 Featured Projects
+
+Project| Description| Technology
+WeatherApp| Weather information application| JavaScript
+More Projects| Coming soon...| Learning
+
+---
+
+📚 Currently Learning
+
+- Data Structures & Algorithms
+- Java  Programming
+- JavaScript
+- Git & GitHub
+
+---
+
+🌐 Connect With Me
+
+- GitHub: https://github.com/sameeksha-dev
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
