@@ -1,8 +1,8 @@
 👩‍💻 Sameeksha Mishra
 
-<h2 align="center">Aspiring Software Developer | Learning & Building 🚀</h2><p align="center">
 <p align="center">
-<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;Learning+Data+Structures+%26+Algorithms;Exploring+Python+%26+JavaScript;Building+My+Coding+Skills" />
+</p>
   <a href="https://www.linkedin.com/in/sameeksha-mishra-316870270/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
