@@ -47,9 +47,9 @@ Project| Description| Technologies
 
 ---
 
-🌐 Connect With Me
 
-- GitHub: https://github.com/sameeksha-dev
+
+
 🤝 Connect With Me
 
 <p align="center">
@@ -59,6 +59,7 @@ Project| Description| Technologies
   <a href="mailto:sameekshamishra381@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
   </a>
+  - GitHub: https://github.com/sameeksha-dev
 </p><p align="center">
   ✨ Always learning | Always building | Always growing
 </p>
