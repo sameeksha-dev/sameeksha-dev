@@ -1,9 +1,7 @@
 👩‍💻 Sameeksha Mishra
 
 <h2 align="center">Aspiring Software Developer | Learning & Building 🚀</h2><p align="center">
-  <a href="www.linkedin.com/in/
-sameeksha-mishra-316870270
-">LinkedIn</a> •
+<a href="www.linkedin.com/in/sameeksha-mishra-316870270">LinkedIn</a> •
   
   <a href="sameekshamishra381@gmail.com">Email</a>
 </p>---
