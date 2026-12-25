@@ -28,12 +28,7 @@ Hello! I'm Sameeksha, a student passionate about technology, coding and software
   <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,git,github,vscode" />
 </p>---
 
-📚 Currently Learning
 
-- Data Structures & Algorithms
-- Java  Programming
-- JavaScript
-- Git & GitHub
 
 ## 🚀 Featured Projects
 
@@ -43,7 +38,26 @@ Hello! I'm Sameeksha, a student passionate about technology, coding and software
 | 💻 Portfolio Website | Personal developer portfolio | HTML, CSS, JavaScript |
 | 📚 More Projects | More exciting projects coming soon! | Learning |
 
+---
 
+📊 GitHub Activity & Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sameeksha-dev&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sameeksha-dev&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sameeksha-dev&theme=tokyo-night&hide_border=true" width="100%"/>
+</p>---
+
+
+📚 Currently Learning
+
+- Data Structures & Algorithms
+- Java  Programming
+- JavaScript
+- Git & GitHub
 
 
 🤝 Connect With Me
