@@ -48,9 +48,8 @@ Hello! I'm Sameeksha, a student passionate about technology, coding and software
 </p>📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sameeksha-dev&theme=tokyo-night&hide_border=true" width="100%"/>
-</p>---
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sameeksha-dev&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true" width="95%"/>
+</p>
 
 📚 Currently Learning
 
