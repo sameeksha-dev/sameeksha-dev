@@ -45,10 +45,7 @@ Hello! I'm Sameeksha, a student passionate about technology, coding and software
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sameeksha-dev&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sameeksha-dev&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
-</p>📈 Contribution Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sameeksha-dev&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true" width="95%"/>
-</p>
+
 
 📚 Currently Learning
 
