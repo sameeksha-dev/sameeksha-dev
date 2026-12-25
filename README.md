@@ -30,10 +30,12 @@ Hello! I'm Sameeksha, a student passionate about technology, coding and software
 
 🚀 Featured Projects
 
-Project| Description| Technology
-WeatherApp| Weather information application| JavaScript
-More Projects| Coming soon...| Learning
+🚀 Featured Projects
 
+Project| Description| Technologies
+🌦️ Weather App| Displays real-time weather information| HTML, CSS, JavaScript
+💻 Portfolio Website| Personal developer portfolio| HTML, CSS, JavaScript
+📚 More Projects| More exciting projects coming soon!| Learning
 ---
 
 📚 Currently Learning
@@ -48,7 +50,18 @@ More Projects| Coming soon...| Learning
 🌐 Connect With Me
 
 - GitHub: https://github.com/sameeksha-dev
+🤝 Connect With Me
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/sameeksha-mishra-316870270">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:sameekshamishra381@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p><p align="center">
+  ✨ Always learning | Always building | Always growing
+</p>
 <p align="center">
   ⭐ Thanks for visiting my profile!
 </p>
