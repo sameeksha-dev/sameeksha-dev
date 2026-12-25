@@ -1,9 +1,14 @@
 👩‍💻 Sameeksha Mishra
 
 <h2 align="center">Aspiring Software Developer | Learning & Building 🚀</h2><p align="center">
-<a href="www.linkedin.com/in/sameeksha-mishra-316870270">LinkedIn</a> •
-<a href="sameekshamishra381@gmail.com">Email</a></p>---
-  
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
+  </a>
+  <a href="mailto:sameekshamishra381@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-orange?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+</p>
 
 ⚡ About Me
 
