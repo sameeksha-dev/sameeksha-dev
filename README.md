@@ -28,16 +28,6 @@ Hello! I'm Sameeksha, a student passionate about technology, coding and software
   <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,git,github,vscode" />
 </p>---
 
-🚀 Featured Projects
-
-🚀 Featured Projects
-
-Project| Description| Technologies
-🌦️ Weather App| Displays real-time weather information| HTML, CSS, JavaScript
-💻 Portfolio Website| Personal developer portfolio| HTML, CSS, JavaScript
-📚 More Projects| More exciting projects coming soon!| Learning
----
-
 📚 Currently Learning
 
 - Data Structures & Algorithms
@@ -45,7 +35,13 @@ Project| Description| Technologies
 - JavaScript
 - Git & GitHub
 
----
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---------|-------------|--------------|
+| 🌦️ Weather App | Displays weather information | HTML, CSS, JavaScript |
+| 💻 Portfolio Website | Personal developer portfolio | HTML, CSS, JavaScript |
+| 📚 More Projects | More exciting projects coming soon! | Learning |
 
 
 
